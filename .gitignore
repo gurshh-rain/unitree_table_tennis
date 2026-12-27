@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+logs/
+MUJOCO_LOG.TXT
